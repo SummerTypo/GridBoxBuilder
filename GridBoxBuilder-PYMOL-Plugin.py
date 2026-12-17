@@ -4,7 +4,7 @@ import time
 import math
 import re
 from pymol.Qt import QtWidgets,QtCore
-from pymol import cmd, gui
+from pymol import cmd,gui
 from chempy import cpv
 ##############################################################################################################
 ##                                                                                                          ##
@@ -463,7 +463,7 @@ def dockingBoxGUI(_Qtcheck,boxname=DEFAULT["prefix"]):
     # --------------------------------------------------------------------------------------------------------
     #  GUI SECTION: Draw Exact Box
     # --------------------------------------------------------------------------------------------------------
-    group=CollapsibleBox("Draw Box From AutoDock Parameters")
+    group=CollapsibleBox("Draw Box From AutoDock/Vina Parameters")
     g_layout=QtWidgets.QFormLayout()
     g_layout.setSpacing(2)
     params_input=QtWidgets.QTextEdit()
@@ -640,7 +640,7 @@ def dockingBoxGUI(_Qtcheck,boxname=DEFAULT["prefix"]):
     group.setSizePolicy(QtWidgets.QSizePolicy.Preferred,QtWidgets.QSizePolicy.Maximum)
     g_layout=QtWidgets.QFormLayout()
     labels=QtWidgets.QHBoxLayout()
-    labels.addWidget(QtWidgets.QLabel("For AutoDock Vina:"))
+    labels.addWidget(QtWidgets.QLabel("For AutoDock/Vina:"))
     labels.addWidget(QtWidgets.QLabel("Real on-screen values:"))
     g_layout.addRow(labels)
     text_display_copy=QtWidgets.QPlainTextEdit()
